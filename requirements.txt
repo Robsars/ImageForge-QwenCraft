@@ -1,0 +1,7 @@
+pyqt5>=5.15.9
+Pillow>=10.3
+requests
+transformers>=4.51.3
+accelerate>=0.33.0
+safetensors
+git+https://github.com/huggingface/diffusers

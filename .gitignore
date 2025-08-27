@@ -1,0 +1,66 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.spec
+
+# Jupyter/IPython
+.ipynb_checkpoints/
+*.ipynb
+
+# Test & coverage
+.coverage
+.tox/
+.nox/
+.cache/
+pytest_cache/
+
+# Hugging Face / PyTorch cache
+~/.cache/huggingface/
+~/.cache/torch/
+hf_cache/
+torch_cache/
+
+# Outputs
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+*.gif
+
+# Environment variables / secrets
+.env
+*.env
